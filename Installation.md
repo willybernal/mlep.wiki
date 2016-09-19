@@ -39,6 +39,14 @@ The following versions have been tested and should be running without problems.
 
 **Note: The current example included in this repo requires EnergyPlus 8.5. You can convert EnergyPlus files to other versions using the  [IDF Version Updater.](http://bigladdersoftware.com/epx/docs/8-5/auxiliary-programs/idf-version-updater.html)**
 
-<!--
-https://github.com/willybernal/mlep/blob/dev/mlep/figs/
--->
+# Simulink Block Configuration
+To run the examples you have to setup the Simulink Block Configuration with the right parameters.
+
+Windows Configuration:
+
+<img align="middle" src="https://github.com/willybernal/mlep/blob/dev/mlep/figs/mlep_setting_windows.png" height="400">
+
+Mac Configuration:
+
+<img align="middle" src="https://github.com/willybernal/mlep/blob/dev/mlep/figs/mlep_settings_mac.png" height="450">
+
