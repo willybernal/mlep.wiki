@@ -1,5 +1,5 @@
 # Troubleshooting
-<img align="middle" src="./mle+/figs/AcceptTimeOut_Error.png" height="200">
+<img align="middle" src="https://github.com/willybernal/mlep/mle+/figs/AcceptTimeOut_Error.png" height="200">
 * If you got the previous error message, your MLE+ settings (in Simulink block) ARE MOST LIKELY NOT correctly set.
 * Double check your settings according to the section on Simulink Block Configuration.
 
