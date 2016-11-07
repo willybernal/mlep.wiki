@@ -31,11 +31,11 @@ The following versions have been tested and should be running without problems.
 
 1. **Windows:**
   * Matlab 2012b, 2013b, 2015a.
-  * EnergyPlus 8.1, 8.2, 8.3, 8.4, 8.5.
+  * EnergyPlus 8.1, 8.2, 8.3, 8.4, 8.5, 8.6.
   
 2. **Mac:**
   * Matlab 2012b, 2013b, 2015a.
-  * EnergyPlus 8.1, 8.2, 8.3, 8.4, 8.5.
+  * EnergyPlus 8.1, 8.2, 8.3, 8.4, 8.5, 8.6.
 
 **Note: The current example included in this repo requires EnergyPlus 8.5. You can convert EnergyPlus files to other versions using the  [IDF Version Updater.](http://bigladdersoftware.com/epx/docs/8-5/auxiliary-programs/idf-version-updater.html)**
 
