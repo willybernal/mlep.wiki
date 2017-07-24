@@ -9,3 +9,6 @@ Other Types of eror might be trying to run an IDF file version with the wrong E+
 
 <img align="middle" src="https://github.com/willybernal/mlep/blob/dev/mlep/figs/Debug_Files.png" height="400">
 
+* Matlab cannot save changes to the path. This occurs when you run mlepInstall.m
+
+<img align="middle" src="https://github.com/willybernal/mlep/blob/dev/mlep/figs/savepath_error.png" height="400">
