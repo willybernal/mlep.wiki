@@ -27,7 +27,7 @@
   * In Matlab, go to the **Examples/LegacyExample** folder and open **simple.slx**. You will need to change the settings (double click on the mlep function block) according to your E+ installation. 
 
 # Supported Versions:
-The following versions have been tested and should be running without problems.
+Theoretically, all versions of Matlab and EnergyPlus should run without problems. However, only the following versions have been tested and should be running without problems.
 
 1. **Windows:**
   * Matlab 2012b, 2013b, 2015a.
